@@ -1,0 +1,10 @@
+- id: adr-toc
+  name: ADR Table of Content
+  description: Add or update table of content for ADRs
+  language: unsupported_script
+  entry: adr-toc.sh
+  pass_filenames: false
+  files: '^doc/adr/(?!README\.md$).*\.md$'
+  args: [
+    "-f", "doc/adr/README.md"
+  ]
